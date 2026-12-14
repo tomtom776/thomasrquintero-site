@@ -2,6 +2,7 @@
 
 Personal portfolio site for Thomas Quintero — GIS Analyst, Houston TX.
 Static HTML/CSS/JS, no build step, no dependencies.
+https://thomasrquintero.com/
 
 ## Editing content
 
