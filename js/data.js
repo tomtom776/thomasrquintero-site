@@ -58,13 +58,13 @@ const SITE_DATA = {
       id: "storm-access-map",
       title: "Houston Post-Storm Route Planner",
       description:
-        "A web app that identifies passable routes through Houston after a " +
-        "storm, helping responders and residents navigate around flooded or " +
-        "blocked roads when it matters most.",
+        "An interactive map that plots a Houston resident's egress route to " +
+        "the nearest freeway and flags what could block it — flood zone " +
+        "exposure, utility poles, and trees within reach of the road.",
       media: {
         type: "image",
         src: "assets/img/storm-access-map.jpg",
-        alt: "Map of passable and blocked routes through Houston after a storm"
+        alt: "3D map of a neighborhood egress route flagging flood zones, utility poles, and trees along the way"
       },
       link: {
         url: "https://tomtom776.github.io/storm-access-map/",
