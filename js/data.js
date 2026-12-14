@@ -55,6 +55,23 @@ const SITE_DATA = {
      ------------------------------------------------------------------ */
   projects: [
     {
+      id: "storm-access-map",
+      title: "Houston Post-Storm Route Planner",
+      description:
+        "An interactive map that plots a Houston resident's egress route to " +
+        "the nearest freeway and flags what could block it — flood zone " +
+        "exposure, utility poles, and trees within reach of the road.",
+      media: {
+        type: "image",
+        src: "assets/img/storm-access-map.jpg",
+        alt: "3D map of a neighborhood egress route flagging flood zones, utility poles, and trees along the way"
+      },
+      link: {
+        url: "https://tomtom776.github.io/storm-access-map/",
+        label: "View Project"
+      }
+    },
+    {
       id: "who-is-my-neighbor",
       title: "Who Is My Neighbor?",
       description:
@@ -88,22 +105,6 @@ const SITE_DATA = {
       }
     },
     {
-      id: "glo-field-visit",
-      title: "GLO Hydraulic Structure Field Visit Data Reviewer",
-      description:
-        "Coordinated a 10-person crew collecting data on 63 hydraulic structures " +
-        "— bridges and culverts — using ArcGIS Field Maps and Leica GPS units. " +
-        "This reviewer is where that field data got validated.",
-      media: {
-        type: "video",
-        src: "assets/videos/glo-field-visit.mp4",
-        srcWebm: "assets/videos/glo-field-visit.webm",
-        poster: "assets/img/glo-field-visit-poster.jpg",
-        alt: "Screen recording of the hydraulic structure field data reviewer"
-      },
-      link: null
-    },
-    {
       id: "wrp-reference-map",
       title: "WRP Reference Map",
       description:
@@ -119,15 +120,18 @@ const SITE_DATA = {
       link: null
     },
     {
-      id: "glo-hot-spot",
-      title: "GLO Hot Spot Analysis",
+      id: "glo-field-visit",
+      title: "GLO Hydraulic Structure Field Visit Data Reviewer",
       description:
-        "A repeatable, objective geospatial analysis quantifying flood exposure " +
-        "across the Texas General Land Office's Central region.",
+        "Coordinated a 10-person crew collecting data on 63 hydraulic structures " +
+        "— bridges and culverts — using ArcGIS Field Maps and Leica GPS units. " +
+        "This reviewer is where that field data got validated.",
       media: {
-        type: "image",
-        src: "assets/img/glo-hot-spot.png",
-        alt: "Methodology diagram of the flood exposure hot spot analysis"
+        type: "video",
+        src: "assets/videos/glo-field-visit.mp4",
+        srcWebm: "assets/videos/glo-field-visit.webm",
+        poster: "assets/img/glo-field-visit-poster.jpg",
+        alt: "Screen recording of the hydraulic structure field data reviewer"
       },
       link: null
     },
